@@ -319,36 +319,38 @@
   <text x="1349.0" y="628" font-size="11" font-weight="500" fill="#64748B" text-anchor="end" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">低漏电音频电容</text>
   <line x1="1370" y1="614" x2="1370" y2="816" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round"/>
   <circle cx="1370" cy="816" r="4.2" fill="#0284C7"/>
-  <circle cx="1726" cy="248" r="4.2" fill="#16A34A"/>
-  <line x1="1726" y1="248" x2="1726" y2="370" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
-  <line x1="1712.0" y1="375.0" x2="1740.0" y2="375.0" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
-  <path d="M 1712.0,388.0 Q 1726,380.0 1740.0,388.0" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
-  <text x="1714.0" y="370.0" font-size="13" font-weight="800" fill="#DC2626" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">+</text>
-  <text x="1747.0" y="375" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">C7</text>
-  <text x="1747.0" y="390" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">470μF/35V</text>
-  <text x="1747.0" y="404" font-size="11" font-weight="500" fill="#64748B" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">松下FC/音频</text>
-  <line x1="1726" y1="390" x2="1726" y2="816" stroke="#0284C7" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="1726" cy="816" r="4.2" fill="#0284C7"/>
-  <circle cx="1792" cy="248" r="4.2" fill="#16A34A"/>
-  <line x1="1792" y1="248" x2="1792" y2="684" stroke="#16A34A" stroke-width="2.0" stroke-linecap="round"/>
-  <line x1="1781.0" y1="686.0" x2="1803.0" y2="686.0" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
-  <line x1="1781.0" y1="694.0" x2="1803.0" y2="694.0" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
-  <text x="1810.0" y="688" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">C8</text>
-  <text x="1810.0" y="703" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">0.1μF WIMA</text>
-  <line x1="1792" y1="696" x2="1792" y2="816" stroke="#0284C7" stroke-width="2.0" stroke-linecap="round"/>
-  <circle cx="1792" cy="816" r="4.2" fill="#0284C7"/>
-  <polyline points="1822,248 1822,460 1850,460" fill="none" stroke="#16A34A" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="1822,816 1822,596 1850,596" fill="none" stroke="#0284C7" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 1850.0,460 A 7.0,7.0 0 0,1 1864.0,460 A 7.0,7.0 0 0,1 1878.0,460 A 7.0,7.0 0 0,1 1892.0,460 A 7.0,7.0 0 0,1 1906.0,460 " fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M 1850.0,596 A 7.0,7.0 0 0,0 1864.0,596 A 7.0,7.0 0 0,0 1878.0,596 A 7.0,7.0 0 0,0 1892.0,596 A 7.0,7.0 0 0,0 1906.0,596 " fill="none" stroke="#0284C7" stroke-width="2.4" stroke-linecap="round"/>
-  <line x1="1854.0" y1="524.0" x2="1902.0" y2="524.0" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="1854.0" y1="532.0" x2="1902.0" y2="532.0" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="1854.0" cy="448" r="3" fill="#16A34A"/>
-  <circle cx="1854.0" cy="608" r="3" fill="#0284C7"/>
-  <text x="1878" y="514.0" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">L1 铁氧体磁环</text>
-  <text x="1878" y="548.0" font-size="11" font-weight="500" fill="#475569" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">双线并绕 4 圈</text>
-  <line x1="1906.0" y1="460" x2="2002" y2="460" stroke="#16A34A" stroke-width="3.2" stroke-linecap="round"/>
-  <line x1="1906.0" y1="596" x2="2002" y2="596" stroke="#0284C7" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="1722" cy="248" r="4.2" fill="#16A34A"/>
+  <line x1="1722" y1="248" x2="1722" y2="370" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="1708.0" y1="375.0" x2="1736.0" y2="375.0" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 1708.0,388.0 Q 1722,380.0 1736.0,388.0" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="1710.0" y="370.0" font-size="13" font-weight="800" fill="#DC2626" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">+</text>
+  <text x="1743.0" y="375" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">C7</text>
+  <text x="1743.0" y="390" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">470μF/35V</text>
+  <text x="1743.0" y="404" font-size="11" font-weight="500" fill="#64748B" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">松下FC/音频</text>
+  <line x1="1722" y1="390" x2="1722" y2="816" stroke="#0284C7" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="1722" cy="816" r="4.2" fill="#0284C7"/>
+  <circle cx="1812" cy="248" r="4.2" fill="#16A34A"/>
+  <line x1="1812" y1="248" x2="1812" y2="684" stroke="#16A34A" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="1801.0" y1="686.0" x2="1823.0" y2="686.0" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1801.0" y1="694.0" x2="1823.0" y2="694.0" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="1794.0" y="688" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">C8</text>
+  <text x="1794.0" y="703" font-size="11.5" font-weight="500" fill="#475569" text-anchor="end" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">0.1μF WIMA</text>
+  <line x1="1812" y1="696" x2="1812" y2="816" stroke="#0284C7" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="1812" cy="816" r="4.2" fill="#0284C7"/>
+  <line x1="1822" y1="248" x2="1834" y2="248" stroke="#16A34A" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="1822" y1="816" x2="1834" y2="816" stroke="#0284C7" stroke-width="3.0" stroke-linecap="round"/>
+  <polyline points="1834,248 1834,460 1854,460" fill="none" stroke="#16A34A" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="1834,816 1834,596 1854,596" fill="none" stroke="#0284C7" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1854.0,460 A 7.0,7.0 0 0,1 1868.0,460 A 7.0,7.0 0 0,1 1882.0,460 A 7.0,7.0 0 0,1 1896.0,460 A 7.0,7.0 0 0,1 1910.0,460 " fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 1854.0,596 A 7.0,7.0 0 0,0 1868.0,596 A 7.0,7.0 0 0,0 1882.0,596 A 7.0,7.0 0 0,0 1896.0,596 A 7.0,7.0 0 0,0 1910.0,596 " fill="none" stroke="#0284C7" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="1858.0" y1="524.0" x2="1906.0" y2="524.0" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="1858.0" y1="532.0" x2="1906.0" y2="532.0" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="1858.0" cy="448" r="3" fill="#16A34A"/>
+  <circle cx="1858.0" cy="608" r="3" fill="#0284C7"/>
+  <text x="1882" y="514.0" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">L1 铁氧体磁环</text>
+  <text x="1882" y="548.0" font-size="11" font-weight="500" fill="#475569" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">双线并绕 4 圈</text>
+  <line x1="1910.0" y1="460" x2="2002" y2="460" stroke="#16A34A" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="1910.0" y1="596" x2="2002" y2="596" stroke="#0284C7" stroke-width="3.2" stroke-linecap="round"/>
   <circle cx="1934" cy="460" r="4.2" fill="#16A34A"/>
   <circle cx="1934" cy="596" r="4.2" fill="#0284C7"/>
   <line x1="1934" y1="460" x2="1934" y2="522" stroke="#16A34A" stroke-width="2.0" stroke-linecap="round"/>
