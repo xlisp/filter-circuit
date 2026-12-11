@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 1440 620">
+  <rect width="1440" height="620" fill="#FFFFFF"/>
+  <rect x="18" y="14" width="1404" height="62" rx="10" fill="#0F172A" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">决定“零交流哼声”的生死线：星形单点接地（正确）vs 串联共地（错误）</text>
+  <text x="40" y="65" font-size="12.5" font-weight="500" fill="#CBD5E1" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">为什么很多电源原理图完美，装出来却依然有 100Hz 嗡嗡声？核心在于是否把 ~20A 充电尖峰电流锁死在“脏地环路”内。</text>
+  <rect x="20" y="92" width="686" height="506" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="2.0"/>
+  <rect x="36" y="108" width="286" height="28" rx="6" fill="#DC2626" stroke="none" stroke-width="1.6"/>
+  <text x="48" y="127" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">✗ 常见错误：一字串联共地（必有嗡声！）</text>
+  <rect x="46" y="175" width="118" height="72" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2.0"/>
+  <text x="105.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">整流桥</text>
+  <text x="105.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">D1~D4</text>
+  <rect x="210" y="175" width="126" height="72" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="2.0"/>
+  <text x="273.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">主滤波电容</text>
+  <text x="273.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">C1 (18800μF)</text>
+  <rect x="382" y="175" width="128" height="72" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2.0"/>
+  <text x="446.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">电容倍增+稳压</text>
+  <text x="446.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">DZ1/C3/C4/R7/C6</text>
+  <rect x="556" y="175" width="126" height="72" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="2.0"/>
+  <text x="619.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">音频设备</text>
+  <text x="619.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">负载 (+24V)</text>
+  <line x1="164" y1="198" x2="210" y2="198" stroke="#DC2626" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="336" y1="198" x2="382" y2="198" stroke="#EA580C" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="510" y1="198" x2="556" y2="198" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="105" y1="247" x2="105" y2="340" stroke="#DC2626" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="273" y1="247" x2="273" y2="340" stroke="#DC2626" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="446" y1="247" x2="446" y2="340" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="619" y1="247" x2="619" y2="340" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="105" y1="340" x2="619" y2="340" stroke="#DC2626" stroke-width="3.4" stroke-linecap="round"/>
+  <rect x="144" y="331" width="84" height="18" rx="3" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.0"/>
+  <text x="186" y="324" font-size="11.5" font-weight="700" fill="#B91C1C" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">铜箔寄生电阻 R_g ≈ 5mΩ</text>
+  <text x="186" y="364" font-size="12" font-weight="800" fill="#DC2626" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">◀══ 20A 100Hz 充电尖峰脉冲 ══▶</text>
+  <polyline points="105,340 105,426 446,426 446,354" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <text x="358" y="412" font-size="11.5" font-weight="700" fill="#B91C1C" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">若稳压参考地/输出地接在整流桥侧，直接串入 ΔV = 20A × 5mΩ = 100mV 尖峰！</text>
+  <rect x="46" y="454" width="636" height="122" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="64" y="480" font-size="13.5" font-weight="800" fill="#B91C1C" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">为什么会失败？</text>
+  <text x="64" y="504" font-size="12" font-weight="500" fill="#334155" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">• 5A 输出时，整流桥向主电容充电的脉冲电流高达 ~20A 峰值（100Hz 窄脉冲）。</text>
+  <text x="64" y="526" font-size="12" font-weight="500" fill="#334155" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">• 哪怕只有几毫欧的走线/焊锡电阻，在 20A 下也会产生 50~100mV 的 100Hz 尖峰压降。</text>
+  <text x="64" y="548" font-size="12" font-weight="700" fill="#991B1B" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">• 稳压器以自己的参考地为基准，参考地抖 50mV，+24V 输出就原封不动跟着抖 50mV！</text>
+  <rect x="734" y="92" width="686" height="506" rx="10" fill="#F0FDF4" stroke="#22C55E" stroke-width="2.0"/>
+  <rect x="750" y="108" width="324" height="28" rx="6" fill="#16A34A" stroke="none" stroke-width="1.6"/>
+  <text x="762" y="127" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">✓ 正确做法：脏地闭环 + ★ 星形单点接地</text>
+  <rect x="760" y="175" width="118" height="72" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2.0"/>
+  <text x="819.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">整流桥</text>
+  <text x="819.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">D1~D4</text>
+  <rect x="924" y="175" width="126" height="72" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="2.0"/>
+  <text x="987.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">主滤波电容</text>
+  <text x="987.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">C1a~C1d</text>
+  <rect x="1096" y="175" width="128" height="72" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2.0"/>
+  <text x="1160.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">电容倍增+稳压</text>
+  <text x="1160.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">DZ1/C3/C4/R7/C6</text>
+  <rect x="1270" y="175" width="126" height="72" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="2.0"/>
+  <text x="1333.0" y="205" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">音频设备</text>
+  <text x="1333.0" y="225" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">负载 (+24V)</text>
+  <line x1="878" y1="198" x2="924" y2="198" stroke="#DC2626" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1050" y1="198" x2="1096" y2="198" stroke="#EA580C" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1224" y1="198" x2="1270" y2="198" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round"/>
+  <polyline points="819,247 819,340 987,340 987,247" fill="none" stroke="#475569" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="903" y="326" font-size="11.5" font-weight="800" fill="#334155" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">粗短线闭环 (≥1.5mm²)</text>
+  <text x="903" y="362" font-size="11.5" font-weight="700" fill="#DC2626" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">20A 充电脉冲锁死在此环内</text>
+  <circle cx="987" cy="340" r="11" fill="#FEF08A" stroke="#0284C7" stroke-width="2.8"/>
+  <circle cx="987" cy="340" r="4.8" fill="#0284C7"/>
+  <text x="969" y="382" font-size="12.5" font-weight="800" fill="#0369A1" text-anchor="end" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">★ STAR GND</text>
+  <text x="969" y="398" font-size="11" font-weight="600" fill="#0284C7" text-anchor="end" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">(C1d 负极焊盘)</text>
+  <polyline points="997,340 1160,340 1160,247" fill="none" stroke="#0284C7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="987,351 987,408 1333,408 1333,247" fill="none" stroke="#0284C7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1160" y="328" font-size="11" font-weight="700" fill="#0284C7" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">独立净地 ① (仅毫安级参考电流)</text>
+  <text x="1188" y="428" font-size="11" font-weight="700" fill="#0369A1" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">独立净地 ② (平滑纯直流返回路径，零100Hz脉冲)</text>
+  <rect x="760" y="454" width="636" height="122" rx="8" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="778" y="480" font-size="13.5" font-weight="800" fill="#15803D" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">星形接地为什么能做到死寂静音？</text>
+  <text x="778" y="504" font-size="12" font-weight="500" fill="#334155" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">• 20A 脉冲电流只在“整流桥负极 ↔ C1a~d 负极”这段粗短线中循环，彻底隔离在净地之外。</text>
+  <text x="778" y="526" font-size="12" font-weight="500" fill="#334155" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">• 稳压器参考地（DZ1/C3/C4/R7/C6）走独立细线直连 ★ STAR GND，路径上电流仅 ~10mA，零干扰。</text>
+  <text x="778" y="548" font-size="12" font-weight="700" fill="#166534" text-anchor="start" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">• 输出地线同样从 ★ STAR GND 单独拉出，保证音频负载两端的地电位绝对干净、无哼声！</text>
+</svg>
